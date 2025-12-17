@@ -11,6 +11,9 @@
     "build:esm": "tsc -b tsconfig.esm.json",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "author": "Astronaut Labs, LLC",
   "license": "MIT",
   "dependencies": {
